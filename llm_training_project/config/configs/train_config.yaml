@@ -48,6 +48,9 @@ log_every_steps: 25              # Logs exactly once per shard
 checkpoint_every_steps: 450      # Checkpoint every 18 shards (aligns with phase shifts)
 eval_every_steps: 450
 
+# MTP Loss
+mtp_loss_weight: float = Field(0.3, ge=0.0, le=1.0, description="Loss weight for t+2 MTP head.")
+
 # -------------------------
 # 7. Paths
 # -------------------------
