@@ -37,3 +37,8 @@ bias: false
 # -------------------------
 compile_model: true
 compile_mode: default
+
+# --------------------------
+# Multi-Token Prediction (Training Only)
+# --------------------------
+use_mtp: bool = Field(True, description="Enable sequential t+2 Multi-Token Prediction during training.")
